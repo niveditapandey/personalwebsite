@@ -11,6 +11,11 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       </p>
     </header>
 
+    <div class="demo-notice" role="note">
+      <p><strong>Demos are private by design.</strong> They work with sensitive scenarios, so each one is shown in a guided walkthrough, on request. To schedule a demo, write to <a href="mailto:np@dendrons.ai?subject=Demo%20request%3A%20Dendrons.ai%20products">np@dendrons.ai</a>.</p>
+      <a class="demo-notice-btn" href="mailto:np@dendrons.ai?subject=Demo%20request%3A%20Dendrons.ai%20products">Schedule a demo</a>
+    </div>
+
     <!-- Problems -->
     <section class="building-section">
       <h2 class="section-heading">Problems</h2>
@@ -106,15 +111,15 @@ import BaseLayout from '../layouts/BaseLayout.astro';
               <span class="suite-label">Intelligence Suite</span>
               <h3 class="suite-name">getHeard</h3>
             </div>
-            <span class="suite-status">Live</span>
+            <span class="suite-status">Private demo</span>
           </div>
           <p class="suite-tagline">Know what's being said. Know what people actually think.</p>
           <p class="suite-description">Media intelligence and stakeholder research for government, public affairs, and research teams - from signal extraction to structured qualitative insight.</p>
           <div class="suite-products">
-            <a href="https://getheardpulse.dendrons.ai" target="_blank" rel="noopener noreferrer" class="suite-pill">Pulse</a>
-            <a href="https://getheardvoice.dendrons.ai" target="_blank" rel="noopener noreferrer" class="suite-pill">Voice</a>
+            <a href="mailto:np@dendrons.ai?subject=Demo%20request%3A%20getHeard%20Pulse" class="suite-pill" title="Request a private demo">Pulse</a>
+            <a href="mailto:np@dendrons.ai?subject=Demo%20request%3A%20getHeard%20Voice" class="suite-pill" title="Request a private demo">Voice</a>
           </div>
-          <a class="suite-link" href="https://intelligence.dendrons.ai" target="_blank" rel="noopener noreferrer">Explore suite →</a>
+          <a class="suite-link" href="mailto:np@dendrons.ai?subject=Demo%20request%3A%20getHeard">Request this demo →</a>
         </div>
 
         <div class="suite-card">
@@ -123,15 +128,15 @@ import BaseLayout from '../layouts/BaseLayout.astro';
               <span class="suite-label">Conversion Suite</span>
               <h3 class="suite-name">getBookings + Newton</h3>
             </div>
-            <span class="suite-status">Live</span>
+            <span class="suite-status">Private demo</span>
           </div>
           <p class="suite-tagline">Turn high-intent searches into confirmed visits.</p>
           <p class="suite-description">Two AI agents that close the gap between online interest and in-person commitment. getBookings hunts for high-intent visitors; Newton converts them into booked appointments.</p>
           <div class="suite-products">
-            <a href="https://getbookings.dendrons.ai" target="_blank" rel="noopener noreferrer" class="suite-pill">getBookings</a>
-            <a href="https://newton.dendrons.ai" target="_blank" rel="noopener noreferrer" class="suite-pill">Newton</a>
+            <a href="mailto:np@dendrons.ai?subject=Demo%20request%3A%20getBookings" class="suite-pill" title="Request a private demo">getBookings</a>
+            <a href="mailto:np@dendrons.ai?subject=Demo%20request%3A%20Dendrons%20Newton" class="suite-pill" title="Request a private demo">Newton</a>
           </div>
-          <a class="suite-link" href="https://conversion.dendrons.ai" target="_blank" rel="noopener noreferrer">Explore suite →</a>
+          <a class="suite-link" href="mailto:np@dendrons.ai?subject=Demo%20request%3A%20getBookings%20%2B%20Newton">Request this demo →</a>
         </div>
 
         <div class="suite-card">
@@ -633,5 +638,42 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     .suite-name {
       font-size: 1rem;
     }
+  }
+  .demo-notice {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding: 1.1rem 1.4rem;
+    margin-bottom: 3rem;
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 6px;
+  }
+  .demo-notice p {
+    margin: 0;
+    font-size: 0.92rem;
+    line-height: 1.65;
+    color: var(--text-secondary);
+  }
+  .demo-notice p strong { color: var(--text-primary); }
+  .demo-notice p a { color: var(--accent); text-decoration: none; }
+  .demo-notice p a:hover { text-decoration: underline; }
+  .demo-notice-btn {
+    flex-shrink: 0;
+    font-family: var(--font-heading);
+    font-size: 0.78rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    padding: 0.55rem 1.1rem;
+    border: 1px solid var(--accent);
+    border-radius: 4px;
+    color: var(--accent);
+    text-decoration: none;
+    transition: background 0.2s ease;
+  }
+  .demo-notice-btn:hover { background: rgba(96, 165, 250, 0.12); }
+  @media (max-width: 640px) {
+    .demo-notice { flex-direction: column; align-items: flex-start; }
   }
 </style>
