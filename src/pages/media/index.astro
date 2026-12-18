@@ -233,6 +233,23 @@ const skipaSections: SubSection[] = [
 
       <div class="event-block">
         <div class="event-header">
+          <span class="event-name">IIM Ranchi - Executive Leadership Programme for SAIL Executives</span>
+          <span class="event-meta">Dec 2026 · Phase I · Steel Authority of India Limited · Invited Speaker</span>
+        </div>
+        <div class="photo-pair">
+          <figure class="photo-item photo-item--portrait">
+            <img src="/media/IIM-Ranchi-SAIL-ELP_Portrait.jpg" alt="At IIM Ranchi for the Executive Leadership Programme for SAIL executives" loading="lazy" />
+            <figcaption>Executive Leadership Programme, IIM Ranchi</figcaption>
+          </figure>
+          <figure class="photo-item photo-item--portrait">
+            <img src="/media/IIM-Ranchi-SAIL-ELP_Whiteboard.jpg" alt="Mapping the AI model landscape on the whiteboard for SAIL executives" loading="lazy" />
+            <figcaption>Mapping the AI model landscape for SAIL</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="event-block">
+        <div class="event-header">
           <span class="event-name">IIM Visakhapatnam - AI Sessions for Senior Executives</span>
           <span class="event-meta">Oct 2026 · Invited Speaker</span>
         </div>
@@ -874,6 +891,23 @@ const skipaSections: SubSection[] = [
   .photo-item--single img {
     height: auto;
     aspect-ratio: 4 / 3;
+  }
+
+  .photo-pair {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .photo-item--portrait {
+    width: calc(50% - 0.5rem);
+    max-width: 300px;
+  }
+
+  .photo-item.photo-item--portrait img {
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-position: center 35%;
   }
 
   .photo-item:hover img {
