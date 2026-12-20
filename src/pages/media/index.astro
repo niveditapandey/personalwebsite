@@ -133,7 +133,7 @@ const skipaSections: SubSection[] = [
     <section class="media-section">
       <h2 class="section-title">Press &amp; Published Work</h2>
 
-      <div class="press-series-group" style="margin-bottom: 2rem;">
+      <div class="press-series-group">
         <div class="press-series-header">
           <div class="press-series-left">
             <span class="press-series-outlet">The Pioneer</span>
@@ -161,70 +161,6 @@ const skipaSections: SubSection[] = [
         </div>
       </div>
 
-      <div class="press-series-group">
-        <div class="press-series-header">
-          <div class="press-series-left">
-            <span class="press-series-outlet">The Pioneer</span>
-            <span class="press-series-divider">·</span>
-            <span class="press-series-name">Marriage, Tradition &amp; the Lives We Need to Build Together</span>
-          </div>
-          <span class="press-series-count">4-part series · Op-Ed</span>
-        </div>
-
-        <div class="press-grid">
-
-          <a class="press-card" href="/media/Pioneer-Part1-OriginalClipping.pdf" target="_blank" rel="noopener">
-            <div class="press-card-top">
-              <span class="press-outlet-tag">The Pioneer</span>
-              <span class="press-card-date">May 23, 2026</span>
-            </div>
-            <div class="press-card-middle">
-              <span class="press-part-label">Part 1</span>
-              <p class="press-card-title">When Marriage Becomes a Moral Obsession</p>
-            </div>
-            <span class="press-card-link">View clipping →</span>
-          </a>
-
-          <a class="press-card" href="/media/Pioneer-Part2-OriginalClipping.pdf" target="_blank" rel="noopener">
-            <div class="press-card-top">
-              <span class="press-outlet-tag">The Pioneer</span>
-              <span class="press-card-date">May 30, 2026</span>
-            </div>
-            <div class="press-card-middle">
-              <span class="press-part-label">Part 2</span>
-              <p class="press-card-title">The Past Is Not the Person</p>
-            </div>
-            <span class="press-card-link">View clipping →</span>
-          </a>
-
-          <a class="press-card" href="/media/Pioneer-Part3-OriginalClipping.pdf" target="_blank" rel="noopener">
-            <div class="press-card-top">
-              <span class="press-outlet-tag">The Pioneer</span>
-              <span class="press-card-date">May 31, 2026</span>
-            </div>
-            <div class="press-card-middle">
-              <span class="press-part-label">Part 3</span>
-              <p class="press-card-title">Seven Vows, Zero Preparation</p>
-            </div>
-            <span class="press-card-link">View clipping →</span>
-          </a>
-
-          <a class="press-card" href="/media/Pioneer-Part4-OriginalClipping.pdf" target="_blank" rel="noopener">
-            <div class="press-card-top">
-              <span class="press-outlet-tag">The Pioneer</span>
-              <span class="press-card-date">Jun 2, 2026</span>
-            </div>
-            <div class="press-card-middle">
-              <span class="press-part-label">Part 4</span>
-              <p class="press-card-title">Testing the Marriage Before the Wedding</p>
-            </div>
-            <span class="press-card-link">View clipping →</span>
-          </a>
-
-        </div>
-      </div>
-
-
     </section>
 
     <!-- Events & Talks -->
@@ -233,16 +169,44 @@ const skipaSections: SubSection[] = [
 
       <div class="event-block">
         <div class="event-header">
-          <span class="event-name">IIM Ranchi - Startup Conclave</span>
-          <span class="event-meta">Feb 2026 · Invited as distinguished guest · Panelist and Judge</span>
+          <span class="event-name">IIM Ranchi - Executive Leadership Programme for SAIL Executives</span>
+          <span class="event-meta">Dec 2026 · Steel Authority of India Limited · Invited Speaker: AI Transformation</span>
+        </div>
+        <div class="photo-pair">
+          <figure class="photo-item photo-item--portrait">
+            <img src="/media/IIM-Ranchi-SAIL-ELP_Portrait.jpg" alt="At IIM Ranchi for the Executive Leadership Programme for SAIL executives" loading="lazy" />
+            <figcaption>Executive Leadership Programme, IIM Ranchi</figcaption>
+          </figure>
+          <figure class="photo-item photo-item--portrait">
+            <img src="/media/IIM-Ranchi-SAIL-ELP_Whiteboard.jpg" alt="Mapping the AI model landscape on the whiteboard for SAIL executives" loading="lazy" />
+            <figcaption>Mapping the AI model landscape for SAIL</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="event-block">
+        <div class="event-header">
+          <span class="event-name">IIM Visakhapatnam - AI Sessions for Senior Executives</span>
+          <span class="event-meta">Oct 2026 · Invited Speaker</span>
+        </div>
+        <figure class="photo-item photo-item--single">
+          <img src="/media/IIM-Vizag-Felicitation.jpg" alt="Felicitated by IIM Visakhapatnam after the AI Sessions for Senior Executives" loading="lazy" />
+          <figcaption>Felicitated by IIM Visakhapatnam</figcaption>
+        </figure>
+      </div>
+
+      <div class="event-block">
+        <div class="event-header">
+          <span class="event-name">IIIT Ranchi - AI Talk</span>
+          <span class="event-meta">Sep 2026 · B.Tech, M.Tech &amp; PhD Orientation Programme · Invited Speaker</span>
         </div>
         <div class="ribbon-wrapper">
           <div class="ribbon-track">
             {[...Array(2)].flatMap(() => [
-              { src: "/media/IIM_PanelDiscussion.JPG", caption: "Panel discussion 1" },
-              { src: "/media/IIM_StartupConclave-Speaking.JPG", caption: "Panel discussion 2" },
-              { src: "/media/IIM_StartupConclave-PanelDiscussion.jpeg", caption: "MSME-Startup Collaboration" },
-              { src: "/media/IIM_AwardPlaque.JPG", caption: "Felicitated as judge & guest speaker" },
+              { src: "/media/IIIT-Ranchi-CandleLighting.jpg", caption: "Lamp lighting - inaugural session" },
+              { src: "/media/IIIT-Ranchi-Speaking1.jpg", caption: "On careers in the AI era" },
+              { src: "/media/IIIT-Ranchi-Speaking2.jpg", caption: "Addressing the incoming batch" },
+              { src: "/media/IIIT-Ranchi-Felicitation.jpg", caption: "Felicitated by IIIT Ranchi" },
             ]).map((p) => (
               <figure class="photo-item">
                 <img src={p.src} alt={p.caption} loading="lazy" />
@@ -251,28 +215,6 @@ const skipaSections: SubSection[] = [
             ))}
           </div>
         </div>
-      </div>
-
-      <div class="event-block">
-        <div class="event-header">
-          <span class="event-name">State Administrative Training Institute</span>
-          <span class="event-meta">Jan-June 2026 · AI-enabled 438 Civil Servants &amp; Government Officers</span>
-        </div>
-        {skipaSections.map((sub, i) => (
-          <div class="event-subsection">
-            <p class="subsection-label">{sub.label}</p>
-            <div class="ribbon-wrapper">
-              <div class="ribbon-track" style={i === 0 ? "animation-duration: 60s" : undefined}>
-                {[...sub.photos, ...sub.photos].map((p) => (
-                  <figure class={`photo-item${p.contain ? ' photo-item--contain' : ''}`}>
-                    <img src={p.src} alt={p.caption} loading="lazy" style={p.position ? `object-position: ${p.position}` : undefined} />
-                    <figcaption>{p.caption}</figcaption>
-                  </figure>
-                ))}
-              </div>
-            </div>
-          </div>
-        ))}
       </div>
 
       <div class="event-block">
@@ -341,16 +283,38 @@ const skipaSections: SubSection[] = [
 
       <div class="event-block">
         <div class="event-header">
-          <span class="event-name">IIIT Ranchi - AI Talk</span>
-          <span class="event-meta">Sep 2026 · B.Tech, M.Tech &amp; PhD Orientation Programme · Invited Speaker</span>
+          <span class="event-name">State Administrative Training Institute</span>
+          <span class="event-meta">Jan-June 2026 · AI-enabled 438 Civil Servants &amp; Government Officers</span>
+        </div>
+        {skipaSections.map((sub, i) => (
+          <div class="event-subsection">
+            <p class="subsection-label">{sub.label}</p>
+            <div class="ribbon-wrapper">
+              <div class="ribbon-track" style={i === 0 ? "animation-duration: 60s" : undefined}>
+                {[...sub.photos, ...sub.photos].map((p) => (
+                  <figure class={`photo-item${p.contain ? ' photo-item--contain' : ''}`}>
+                    <img src={p.src} alt={p.caption} loading="lazy" style={p.position ? `object-position: ${p.position}` : undefined} />
+                    <figcaption>{p.caption}</figcaption>
+                  </figure>
+                ))}
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <div class="event-block">
+        <div class="event-header">
+          <span class="event-name">IIM Ranchi - Startup Conclave</span>
+          <span class="event-meta">Feb 2026 · Invited as distinguished guest · Panelist and Judge</span>
         </div>
         <div class="ribbon-wrapper">
           <div class="ribbon-track">
             {[...Array(2)].flatMap(() => [
-              { src: "/media/IIIT-Ranchi-CandleLighting.jpg", caption: "Lamp lighting - inaugural session" },
-              { src: "/media/IIIT-Ranchi-Speaking1.jpg", caption: "On careers in the AI era" },
-              { src: "/media/IIIT-Ranchi-Speaking2.jpg", caption: "Addressing the incoming batch" },
-              { src: "/media/IIIT-Ranchi-Felicitation.jpg", caption: "Felicitated by IIIT Ranchi" },
+              { src: "/media/IIM_PanelDiscussion.JPG", caption: "Panel discussion 1" },
+              { src: "/media/IIM_StartupConclave-Speaking.JPG", caption: "Panel discussion 2" },
+              { src: "/media/IIM_StartupConclave-PanelDiscussion.jpeg", caption: "MSME-Startup Collaboration" },
+              { src: "/media/IIM_AwardPlaque.JPG", caption: "Felicitated as judge & guest speaker" },
             ]).map((p) => (
               <figure class="photo-item">
                 <img src={p.src} alt={p.caption} loading="lazy" />
@@ -358,34 +322,6 @@ const skipaSections: SubSection[] = [
               </figure>
             ))}
           </div>
-        </div>
-      </div>
-
-      <div class="event-block">
-        <div class="event-header">
-          <span class="event-name">IIM Visakhapatnam - AI Sessions for Senior Executives</span>
-          <span class="event-meta">Oct 2026 · Invited Speaker</span>
-        </div>
-        <figure class="photo-item photo-item--single">
-          <img src="/media/IIM-Vizag-Felicitation.jpg" alt="Felicitated by IIM Visakhapatnam after the AI Sessions for Senior Executives" loading="lazy" />
-          <figcaption>Felicitated by IIM Visakhapatnam</figcaption>
-        </figure>
-      </div>
-
-      <div class="event-block">
-        <div class="event-header">
-          <span class="event-name">IIM Ranchi - Executive Leadership Programme for SAIL Executives</span>
-          <span class="event-meta">Dec 2026 · Steel Authority of India Limited · Invited Speaker: AI Transformation</span>
-        </div>
-        <div class="photo-pair">
-          <figure class="photo-item photo-item--portrait">
-            <img src="/media/IIM-Ranchi-SAIL-ELP_Portrait.jpg" alt="At IIM Ranchi for the Executive Leadership Programme for SAIL executives" loading="lazy" />
-            <figcaption>Executive Leadership Programme, IIM Ranchi</figcaption>
-          </figure>
-          <figure class="photo-item photo-item--portrait">
-            <img src="/media/IIM-Ranchi-SAIL-ELP_Whiteboard.jpg" alt="Mapping the AI model landscape on the whiteboard for SAIL executives" loading="lazy" />
-            <figcaption>Mapping the AI model landscape for SAIL</figcaption>
-          </figure>
         </div>
       </div>
 
