@@ -883,31 +883,15 @@ const skipaSections: SubSection[] = [
     background: rgba(255,255,255,0.04);
   }
 
-  .photo-item--single {
-    width: 100%;
-    max-width: 480px;
-  }
-
-  .photo-item--single img {
-    height: auto;
-    aspect-ratio: 4 / 3;
-  }
-
+  /* Standalone photos use the same 320x240 frame as the ribbon photos */
   .photo-pair {
     display: flex;
     gap: 1rem;
     flex-wrap: wrap;
   }
 
-  .photo-item--portrait {
-    width: calc(50% - 0.5rem);
-    max-width: 300px;
-  }
-
-  .photo-item.photo-item--portrait img {
-    height: auto;
-    aspect-ratio: 4 / 5;
-    object-position: center 35%;
+  .photo-item--portrait img {
+    object-position: center 30%;
   }
 
   .photo-item:hover img {
