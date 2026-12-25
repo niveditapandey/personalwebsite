@@ -972,4 +972,26 @@ const skipaSections: SubSection[] = [
       width: auto;
     }
   }
+
+  /* TV & Video: two per row on wider screens, so Naxatra Parts 1 and 2 sit together.
+     The first item spans the row (video left, text right) to keep that pairing. */
+  @media (min-width: 769px) {
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 2.25rem 1.25rem;
+      align-items: start;
+    }
+
+    .video-item:first-child {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem;
+      align-items: start;
+    }
+
+    .video-meta .video-title { font-size: 0.9rem; }
+    .video-meta .video-description { font-size: 0.8rem; line-height: 1.6; }
+  }
 </style>
