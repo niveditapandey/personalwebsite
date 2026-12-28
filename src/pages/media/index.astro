@@ -174,11 +174,21 @@ const skipaSections: SubSection[] = [
           <span class="event-name">Bharat Electronics Limited (BEL) - AI Envisioning and Transformation in Defence Electronics</span>
           <span class="event-meta">Dec 2026 · Strategic Leadership Programme at IIM Ranchi · Invited Speaker</span>
         </div>
-        <div class="photo-pair">
-          <figure class="photo-item photo-item--portrait">
-            <img src="/media/IIM-Ranchi-BEL-SLP_Speaker.jpg" alt="At IIM Ranchi for the Strategic Leadership Programme for Bharat Electronics Limited executives" loading="lazy" style="object-position: center 60%;" />
-            <figcaption>Strategic Leadership Programme, IIM Ranchi</figcaption>
-          </figure>
+        <div class="ribbon-wrapper">
+          <div class="ribbon-track">
+            {[...Array(2)].flatMap(() => [
+              { src: "/media/IIM-Ranchi-BEL-SLP_Classroom.jpg", caption: "Session with BEL executives at IIM Ranchi" },
+              { src: "/media/IIM-Ranchi-BEL-SLP_Whiteboard.jpg", caption: "Sketching how retrieval-augmented generation works" },
+              { src: "/media/IIM-Ranchi-BEL-SLP_CrossIndustry.jpg", caption: "Cross-industry lessons: AI in mining" },
+              { src: "/media/IIM-Ranchi-BEL-SLP_DigitalTwin.jpg", caption: "Digital-twin maintenance: the Rolls-Royce case" },
+              { src: "/media/IIM-Ranchi-BEL-SLP_Speaker.jpg", caption: "Strategic Leadership Programme, IIM Ranchi", position: "center 60%" },
+            ]).map((p) => (
+              <figure class="photo-item">
+                <img src={p.src} alt={p.caption} loading="lazy" style={p.position ? `object-position: ${p.position};` : undefined} />
+                <figcaption>{p.caption}</figcaption>
+              </figure>
+            ))}
+          </div>
         </div>
       </div>
 
