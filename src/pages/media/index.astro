@@ -198,19 +198,19 @@ const skipaSections: SubSection[] = [
           <span class="event-name">Steel Authority of India Limited (SAIL) - AI Envisioning and Transformation in Steel</span>
           <span class="event-meta">Dec 2026 · Executive Leadership Programme at IIM Ranchi · Invited Speaker</span>
         </div>
-        <div class="photo-pair">
-          <figure class="photo-item">
-            <img src="/media/IIM-Ranchi-SAIL-ELP_Classroom.jpg" alt="Classroom view of the AI session for SAIL executives at IIM Ranchi" loading="lazy" />
-            <figcaption>AI in steel: session with SAIL executives</figcaption>
-          </figure>
-          <figure class="photo-item">
-            <img src="/media/IIM-Ranchi-SAIL-ELP_Whiteboard-Wide.jpg" alt="Mapping the AI model landscape on the whiteboard for SAIL executives" loading="lazy" />
-            <figcaption>Mapping the AI model landscape for SAIL</figcaption>
-          </figure>
-          <figure class="photo-item photo-item--portrait">
-            <img src="/media/IIM-Ranchi-SAIL-ELP_Portrait.jpg" alt="At IIM Ranchi for the Executive Leadership Programme for SAIL executives" loading="lazy" />
-            <figcaption>Executive Leadership Programme, IIM Ranchi</figcaption>
-          </figure>
+        <div class="ribbon-wrapper">
+          <div class="ribbon-track">
+            {[...Array(2)].flatMap(() => [
+              { src: "/media/IIM-Ranchi-SAIL-ELP_Classroom.jpg", caption: "AI in steel: session with SAIL executives" },
+              { src: "/media/IIM-Ranchi-SAIL-ELP_Whiteboard-Wide.jpg", caption: "Mapping the AI model landscape for SAIL" },
+              { src: "/media/IIM-Ranchi-SAIL-ELP_Portrait.jpg", caption: "Executive Leadership Programme, IIM Ranchi", position: "center 30%" },
+            ]).map((p) => (
+              <figure class="photo-item">
+                <img src={p.src} alt={p.caption} loading="lazy" style={p.position ? `object-position: ${p.position};` : undefined} />
+                <figcaption>{p.caption}</figcaption>
+              </figure>
+            ))}
+          </div>
         </div>
       </div>
 
@@ -908,7 +908,7 @@ const skipaSections: SubSection[] = [
     line-height: 1.4;
   }
 
-  /* Collage display - full image, no crop. Ribbon on desktop, static grid on mobile. */
+  /* Collage display - full image, no crop. Scrolls as a ribbon on all screen sizes. */
   .collage-row {
     overflow: hidden;
     mask-image: linear-gradient(to right, transparent 0%, black 5%, black 95%, transparent 100%);
@@ -974,29 +974,12 @@ const skipaSections: SubSection[] = [
       animation-duration: 20s;
     }
 
-    .collage-row {
-      overflow: visible;
-      mask-image: none;
-      -webkit-mask-image: none;
+    .collage-item {
+      width: 250px;
     }
 
     .collage-track {
-      width: auto;
-      animation: none;
-    }
-
-    .collage-set {
-      flex-wrap: wrap;
-    }
-
-    .collage-set--dup {
-      display: none;
-    }
-
-    .collage-item {
-      flex: 1 1 220px;
-      max-width: 300px;
-      width: auto;
+      animation-duration: 20s;
     }
   }
 
